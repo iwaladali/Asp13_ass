@@ -1,0 +1,14 @@
+﻿<!DOCTYPE html>
+    <html>
+    <head>
+        <title>Categories</title>
+    </head>
+    <body>
+    @foreach(var cat in Model){
+        <h2>Category Name: @cat.Name</h2>
+        <p>Category Id: @cat.Id</p>
+        <a href="/Category/Details/@cat.Id" class="btn btn-info">detailes</a>
+        <a href="/Category/Delete/@cat.Id" class="btn btn-info">delete</a>
+    }
+</body>
+    </html>
